@@ -70,7 +70,7 @@ def main():
 
     cmd = ["ffmpeg", "-y"]
     for c in cards:
-        cmd += ["-loop", "1", "-t", str(SEC), "-i", c]
+        cmd += ["-i", c]
     music = "materials/music.mp3"
     has_music = os.path.exists(music)
     if has_music:
